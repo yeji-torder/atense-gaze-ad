@@ -1,0 +1,8 @@
+.env
+*.pem
+*.key
+secrets/
+node_modules/
+dist/
+.vercel
+.DS_Store
